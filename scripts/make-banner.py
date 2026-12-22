@@ -26,10 +26,10 @@ CORAL, TEAL = "#FF6B47", "#21C7A8"
 # Each line is a list of (text, highlight) segments; highlights use the coral accent.
 LINES = [
     [("Building ", False), ("Retec", True), (": smart tools for everyday work", False)],
-    [("OCR", True), (": Vietnamese text from images & PDFs", False)],
-    [("PHOTO", True), (": edit text in photos, keep the font", False)],
+    [("RETEC DOCS", True), (": read & edit images and PDFs", False)],
+    [("DASH", True), (": terminal, editor & git in one place", False)],
+    [("MACGUARD", True), (": audit and harden macOS", False)],
     [("FEEDSIFT", True), (": a cleaner Facebook & X feed", False)],
-    [("JOBS", True), (": 14 job boards, one search", False)],
 ]
 SLOT, TYPE, ERASE = 5.0, 1.6, 0.8
 T = SLOT * len(LINES) + TYPE            # extra TYPE so line 0 re-types after the last erase

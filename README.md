@@ -14,7 +14,8 @@
 
 I'm Nam. I build practical software: automation bots, internal tools and small products that save people time. I care about systems that are simple to run and honest about their trade-offs.
 
-- 🛠️ Building **[Retec](https://retec.vn/)**, four live tools for everyday work: OCR, PHOTO, FEEDSIFT and JOBS.
+- 🛠️ Building **[Retec Docs](https://retec.vn/docs/)**, one page for everything you do with images and PDFs.
+- 🔓 Sharing open-source tools: **[Dash](https://github.com/namtao/dash)**, **[macguard](https://github.com/namtao/macguard)** and **[FeedSift](https://github.com/namtao/feedsift)**.
 - 🤖 Automating the boring parts with Python, Node.js and LLMs.
 
 ---
@@ -25,6 +26,7 @@ I'm Nam. I build practical software: automation bots, internal tools and small p
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/Chrome%20Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
@@ -36,14 +38,26 @@ I'm Nam. I build practical software: automation bots, internal tools and small p
 
 ## 🚀 Retec
 
-**[Retec](https://retec.vn/)** is a set of smart tools for everyday work.
+**[Retec Docs](https://retec.vn/docs/)** handles images and PDFs in one place: drop a file once, then pick a tool. The interface is in Vietnamese and English.
 
-| Product | What it does | Status |
+| Tool | What it does |
+|---|---|
+| **Extract text** | Reads Vietnamese and English, including handwriting and formulas, and translates the result English ↔ Vietnamese. |
+| **Extract fields** | Returns just the information you name, as a table. |
+| **Replace text** | Edits text in photos and scans while keeping the original font, ink colour and layout. |
+| **Redact** | Covers phone numbers, account numbers, ID numbers and other sensitive details. |
+| **Export** | Saves to Word, Excel or a searchable two-layer PDF. |
+| **[Developer API](https://retec.vn/docs/api-docs)** | Calls the same text and field extraction from your own code. |
+
+---
+
+## 🔓 Open source
+
+| Project | What it does | Built with |
 |---|---|---|
-| **[OCR](https://ocr.retec.vn/)** | Turns images and PDFs into text. Reads Vietnamese and English, including handwriting and formulas, extracts the fields you need, exports to Word or two-layer PDF and translates English ↔ Vietnamese. | Live |
-| **[PHOTO](https://photo.retec.vn/)** | Edits text in photos and scans while keeping the original font, ink colour and layout. | Live |
-| **[FEEDSIFT](https://feedsift.retec.vn/)** | Free, open-source browser extension that hides ads, videos and suggestions in Facebook and X feeds. | Live |
-| **[JOBS](https://jobs.retec.vn/)** | Search by job title or field and see listings from 14 Vietnamese job boards in one list. | Live |
+| **[Dash](https://github.com/namtao/dash)** | Local workspace in the browser, on desktop and phone: terminals, file editor, git, databases and Claude Code chat, for local and SSH projects. | Node.js |
+| **[macguard](https://github.com/namtao/macguard)** | Command-line tool that audits and hardens macOS with 55 checks, and explains every fix before running it. | Rust |
+| **[FeedSift](https://github.com/namtao/feedsift)** | Browser extension that hides ads, videos and suggestions in Facebook and X feeds, with optional LLM scoring. | JavaScript |
 
 ---
 
